@@ -7,7 +7,9 @@ authors = [
     { name = "sandeepbhujabal", email = "sandeep.bhujabal@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "openai>=3.72.0",
+]
 
 [project.scripts]
 ai = "ai:main"
