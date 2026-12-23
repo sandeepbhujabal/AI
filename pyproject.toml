@@ -9,7 +9,9 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "gradio>=6.34.0",
+    "graphviz>=0.21",
     "openai>=3.72.0",
+    "openai-agents[litellm]>=0.29.0",
     "pypdf>=7.4.2",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
