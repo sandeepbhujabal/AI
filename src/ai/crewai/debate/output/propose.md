@@ -1,0 +1,13 @@
+I strongly support the motion: **there should be clear laws to regulate LLMs**.
+
+LLMs are no longer experimental tools; they are powerful systems being used in education, healthcare, hiring, law, finance, journalism, and government. When a technology can influence what people learn, buy, believe, or even whether they get a job or loan, leaving it largely unregulated is irresponsible. **Clear laws are necessary to protect the public from harm, ensure accountability, and build trust in AI.**
+
+First, **LLMs can cause real harm at scale**. They can produce false information, biased outputs, privacy violations, and harmful advice—quickly and convincingly. Because these models are trained on vast amounts of data, they may reproduce discrimination, misinformation, or copyrighted material without users realizing it. Without legal standards, victims have little recourse when damage occurs.
+
+Second, **regulation creates accountability**. Right now, if an AI system gives dangerous medical advice, leaks sensitive data, or unfairly discriminates, responsibility is often vague. Is it the developer, the deployer, or the user? Clear laws would define duties, liability, transparency requirements, and safety testing standards. That means companies cannot simply profit from AI while avoiding responsibility for its consequences.
+
+Third, **clear laws do not stop innovation—they make it sustainable**. Good regulation sets boundaries so responsible companies can innovate with confidence. Just as traffic laws do not prevent driving but make it safer, AI laws would create a stable environment where businesses, consumers, and institutions know the rules. This encourages trust, adoption, and long-term growth.
+
+Finally, **the stakes are too high to rely on voluntary self-regulation**. Companies have incentives to release powerful models quickly, often before risks are fully understood. Public safety should not depend on corporate goodwill. We regulate medicines, aircraft, and food because they affect people’s lives. LLMs, which can shape information and decision-making on a massive scale, deserve the same seriousness.
+
+In short, **clear laws are essential because they protect people, assign responsibility, and ensure AI develops safely and fairly**. The question is not whether LLMs should exist—it is whether they should operate in a legal vacuum. They should not. We need clear, enforceable regulation now.
