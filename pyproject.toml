@@ -10,6 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "gradio>=6.34.0",
     "graphviz>=0.21",
+    "ipython>=9.19.1",
     "openai>=3.72.0",
     "openai-agents[litellm]>=0.29.0",
     "pypdf>=7.4.2",

@@ -2,12 +2,14 @@ from email.mime import message
 import os
 from unittest import result
 from urllib import response
+from pydantic import BaseModel
 import requests
 import asyncio
 from dotenv import load_dotenv
 from openai.types.responses import ResponseTextDeltaEvent
 from agents import Agent, Runner, trace, function_tool, SQLiteSession
 from agents.extensions.models.litellm_model import LitellmModel
+from pydantic import BaseModel, Field
 
 load_dotenv(override=True)
 
@@ -51,8 +53,24 @@ async def memory_test() -> None:
     response = await Runner.run(test_agent, "What's my name?", session=session)
     print(response.final_output)
 
+async def structured_output() -> None:
+    class JokeOutput(BaseModel):
+        joke: str = Field(..., description="The joke text")
+        length: int = Field(..., description="Length of the joke in characters")
+
+    structured_agent = Agent(
+        name="StructuredJokeTeller",
+        model=MODEL_NAME,
+        instructions="You are a joke teller that outputs jokes in a structured format.",
+        output_type=JokeOutput
+    )
+
+    result = await Runner.run(structured_agent, "Tell me a short joke about AI.")
+    print(result.final_output)
+
 if __name__ == "__main__":
-    asyncio.run(memory_test())
+    asyncio.run(structured_output())
+    # asyncio.run(memory_test())
     # asyncio.run(call_push_tool_test("Hello, world!"))
     # asyncio.run(main_stream())
     # asyncio.run(main())
