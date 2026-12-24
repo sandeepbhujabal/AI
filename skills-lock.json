@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "ask-docs": {
+      "commit": "bd887f342be7743b59f1f2dc955dc035c180b5b2",
+      "computedHash": "3df4e657bc3f14ebbceacc6da2022f532565abb90230266d00262e19fa38ff4c",
+      "skillPath": "skills/ask-docs/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "design-agent": {
+      "commit": "bd887f342be7743b59f1f2dc955dc035c180b5b2",
+      "computedHash": "d7864f4aee92bc49f8c99a43520c1c715ccfb25a830b2d1cef5e6a941abfc695",
+      "skillPath": "skills/design-agent/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "design-task": {
+      "commit": "bd887f342be7743b59f1f2dc955dc035c180b5b2",
+      "computedHash": "40adc843777e50022dfc4be8cc4d63f19f2563c1d337cb754b528fe0669d5d90",
+      "skillPath": "skills/design-task/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "getting-started": {
+      "commit": "bd887f342be7743b59f1f2dc955dc035c180b5b2",
+      "computedHash": "4db3d4352e72f36c3c9383f592c6616ede9f19430a5ca53c4f8f24cd875be7ca",
+      "skillPath": "skills/getting-started/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
